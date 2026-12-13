@@ -1,0 +1,23 @@
+{
+  "name": "headless-cms",
+  "version": "1.0.0",
+  "description": "Small headless CMS API: content types, drafts, revisions and publishing on Postgres",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/src/server.js",
+    "test": "tsc && node --test --test-concurrency=1 dist/test/*.test.js",
+    "bench": "tsc && node dist/scripts/bench.js"
+  },
+  "author": "Tom Ngo",
+  "license": "MIT",
+  "dependencies": {
+    "fastify": "^5.12.9",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/pg": "^8.23.1",
+    "typescript": "^5.9.3"
+  },
+  "type": "module"
+}
